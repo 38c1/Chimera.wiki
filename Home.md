@@ -2,6 +2,6 @@
 
 Here, you can learn how to setup and use Chimera with your Scratch projects.
 
-[Installation](38c1/Chimera/wiki/Installation)
+[Installation](https://github.com/38c1/Chimera/wiki/Installation)
 
-[Documentation](38c1/Chimera/wiki/Documentation)
+[Documentation](https://github.com/38c1/Chimera/wiki/Documentation)
