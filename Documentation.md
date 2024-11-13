@@ -24,6 +24,6 @@ cloud = Chimera(
 # cloud.get_var("CloudVariable1"))
 # cloud.set_var("CloudVariable2"))
 ```
-**Note**: Chimera will eventually switch to a package. Once that happens, you will need to update your code to adjust to the change.
+**Note**: Chimera will eventually switch to PyPI. Once that happens, you will need to update your code to adjust to the change.
 
 ***
