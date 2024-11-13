@@ -12,11 +12,8 @@ Currently, **Chimera** only supports authenticating through `session_id`. This i
 To authenticate through your `session_id`, you can copy this simple code and paste it into your script.
 
 ```
-import requests
 import time
-
-# Load and execute chimera.py from URL
-exec(requests.get("https://raw.githubusercontent.com/38c1/Chimera/refs/heads/main/chimera/chimera.py").text)
+from chimera import Chimera
 
 cloud = Chimera(
         project_id="ENTER_YOUR_PROJECT_ID",
