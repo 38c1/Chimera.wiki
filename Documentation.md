@@ -1,5 +1,3 @@
-# Documentation
-
 Here, you will learn how to use **Chimera**. This also contains a special section for useful code not yet integrated fully into **Chimera**.
 
 
