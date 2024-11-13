@@ -6,5 +6,9 @@ Currently, Chimera is not on PyPI, since this repo is relatively small, a bandai
 
 To install with the exec command, import requests and run this code:
 
+```pip
+pip install git+https://github.com/38c1/Chimera.git
 ```
-exec(requests.get("https://raw.githubusercontent.com/38c1/Chimera/refs/heads/main/chimera.py").text) ```
+```python
+from chimera import Chimera
+```
