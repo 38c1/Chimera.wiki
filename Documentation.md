@@ -11,7 +11,7 @@ Currently, **Chimera** only supports authenticating through `session_id`. This i
 
 To authenticate through your `session_id`, you can copy this simple code and paste it into your script.
 
-```
+```python
 import time
 from chimera import Chimera
 
