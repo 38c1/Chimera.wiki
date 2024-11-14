@@ -5,7 +5,7 @@ Here, you will learn how to use **Chimera**. This also contains a special sectio
 
 ## Authentication
 
-Currently, **Chimera** only supports authenticating through `session_id`. This is partially due to the fact that **Chimera** is built for high pressure environments that may be rate limited by the Scratch API. It would not make sence adding it because environments like that cannot authenticate through username and password.
+Currently, **Chimera** only supports authenticating through `session_id`. This is partially due to the fact that **Chimera** is built for high pressure environments that may be rate limited by the Scratch API. It would not make sense adding it because environments like that cannot authenticate through username and password.
 
 ### Authenticating through `session_id` (Includes `project_id`)
 
