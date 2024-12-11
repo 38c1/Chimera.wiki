@@ -4,6 +4,9 @@ Chimera can be easily installed with just a few lines of code.
 
 Currently Chimera is not on PyPI since this repo is relatively small.
 
+> [!CAUTION]
+> Chimera is in it's very early stages of development and is prone to issues.
+
 To install **Chimera**, run this code:
 
 ```console
